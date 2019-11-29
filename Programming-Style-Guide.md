@@ -1,4 +1,4 @@
-Peakaboo's style guideline is a _guideline_. It exists to describe a set of best practices to produce code which is readable, reliable, and consistent with Peakaboo's existing code base. Rigid adherence to the style is preferred but not required. Large and consistent departures may raise some eyebrows.
+Peakaboo's style guideline is a _guideline_. It exists to describe a set of best practices to produce code which is readable, reliable, and consistent with Peakaboo's existing code base. Consistent (but not rigid) adherence to the style is preferred. Large and consistent departures will raise eyebrows.
 
 ## Code Formatting
 
