@@ -1,6 +1,7 @@
-![image](title/logo.png)
-![image](title/peakaboo.png)
-![image](title/usersguide.png)
+<img align="center" src="title/logo.png" />
+<img align="center" src="title/peakaboo.png" />
+<img align="center" src="title/usersguide.png" />
+
 Version 5.5
 
 # Introduction
