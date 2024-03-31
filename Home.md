@@ -1,5 +1,5 @@
 <p align="center">
-<img witdh="512" height="512" src="title/logo.png" />
+<img height="384" width="385" src="title/logo.png" />
 <br><br>
 <img align="center" src="title/peakaboo.png" />
 <br><br>
