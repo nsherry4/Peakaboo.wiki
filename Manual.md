@@ -1,8 +1,9 @@
-<img align="center" src="title/logo.png" />
+<p align="center">
+<img witdh="512" src="title/logo.png" />
 <img align="center" src="title/peakaboo.png" />
 <img align="center" src="title/usersguide.png" />
-
 Version 5.5
+</p>
 
 # Introduction
 
