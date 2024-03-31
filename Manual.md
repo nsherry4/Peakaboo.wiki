@@ -1,6 +1,6 @@
-![image](title/logo.pdf)
-![image](title/peakaboo.pdf)
-![image](title/usersguide.pdf)
+![image](title/logo.png)
+![image](title/peakaboo.png)
+![image](title/usersguide.png)
 Version 5.5
 
 # Introduction
