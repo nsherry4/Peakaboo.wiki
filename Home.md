@@ -5,5 +5,5 @@
 <br><br>
 <img align="center" src="title/usersguide.png" />
 <br><br>
-Version 6.0
+Version 6.1
 </p>
