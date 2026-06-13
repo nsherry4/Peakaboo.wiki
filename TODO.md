@@ -1,5 +1,0 @@
- - Add section to mapping talking about colour palettes
-   - Add detail about setting the default in the advanced settings panel
- - Update screenshots
- - Overhaul plugins documentation
- - Have claude code update the Extending Peakaboo section
